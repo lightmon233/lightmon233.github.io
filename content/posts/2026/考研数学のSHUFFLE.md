@@ -1,7 +1,7 @@
 ---
 title: "考研数学のSHUFFLE"
 date: 2026-12-03T17:35:28+08:00
-draft: true
+draft: false
 description: ""
 categories: ["知识梳理"]
 tags: ["考研", "高等数学", "线性代数", "概率论"]
