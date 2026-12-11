@@ -9,18 +9,80 @@ tags: ["考研", "高等数学", "线性代数", "概率论"]
 
 {{< katex >}}
 
-## Gamma函数
+## \(\Gamma\)函数
 
-### 定义
+$$ \Gamma(s) = \int_0^{+\infty} x^{s-1} e^{-x} \, dx (z>0) $$
 
-$$ \Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}, dt \quad (\operatorname{Re}(z) > 0) $$
+### 性质
 
-## 矩阵的tr
+#### 递推公式
+
+$$ \Gamma(s+1) = s \Gamma(s) $$
+
+由此递推公式, 可以推出其阶乘公式:
+
+$$ \Gamma(n+1) = n! $$
+
+#### 当\(s \rightarrow 0^+\)时, \(\Gamma(s) \rightarrow +\infty\) 
+
+#### 余元公式
+
+$$ \Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin \pi s} (0<s<1)$$
+
+#### 概率论相关
+
+在 \()\displaystyle \Gamma(s) = \int_0^{+\infty} e^{-x} x^{s-1} dx\) 中，作代换 \(x = u^2\)，有
+
+$$
+\Gamma(s) = 2 \int_0^{+\infty} e^{-u^2} u^{2s-1} du. \tag{5-2}
+$$
+
+再令 \(2s-1 = t\) 或 \(s = \frac{1+t}{2}\)，即有
+
+$$
+\int_0^{+\infty} e^{-u^2} u^t du = \frac{1}{2} \Gamma\left( \frac{1+t}{2} \right) \quad (t > -1).
+$$
+
+上式左端是实际应用中常见的积分，它的值可以通过上式用 \(\Gamma\) 函数计算出来。
+
+在(5-2)中，令 \(s = \frac{1}{2}\)，得
+
+$$
+2 \int_0^{+\infty} e^{-u^2} du = \Gamma\left( \frac{1}{2} \right) = \sqrt{\pi}.
+$$
+
+从而
+
+$$
+\int_0^{+\infty} e^{-u^2} du = \frac{\sqrt{\pi}}{2}.
+$$
+
+上式左端的积分是在概率论中常用的积分.
+
+> 关于此函数的介绍可见高等数学第七版p268
+
+## 矩阵的迹(\(tr\))
 
 矩阵的tr是其特征值的总和
 
-相似矩阵的tr相同,因为他们的特征值完全相同
+相似矩阵的tr相同, 因为他们的特征值完全相同.
+
+实际上,
+
+$$ \det(\lambda \boldsymbol{I} - \boldsymbol{B}) = \det(\boldsymbol{P}^{-1}(-\lambda \boldsymbol{I} - \boldsymbol{A})\boldsymbol{P}) = \det(\boldsymbol{P}^{-1})\det(\lambda \boldsymbol{I} - \boldsymbol{A})\det(\boldsymbol{P}) = \det(\lambda \boldsymbol{I} - \boldsymbol{A}) $$
+
+其中\(I\)为单位矩阵
 
 ## 曲率
 
 $$ K = \frac{\left | {y}'' \right |}{(1 + {y}'^2)^{\frac{3}{2}}} $$
+
+### 曲率圆
+
+在点\(M\)处的曲线的法线上, 在凹的一侧取一点\(D\), 使\(|DM|=\frac{1}{K}=\rho\), 以\(D\)为圆心, \(\rho\)为半径作圆, 这个圆即为曲线在点\(M\)处的曲率圆
+
+#### 曲率中心
+
+即曲率圆的圆心, 有以下计算公式:
+
+$$ (\alpha, \beta) = \left( x - \frac{y'(1 + y'^2)}{y''}, \ y + \frac{1 + y'^2}{y''} \right) $$
