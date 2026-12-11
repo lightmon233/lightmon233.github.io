@@ -28,7 +28,7 @@ $$ \Gamma(n+1) = n! $$
 #### 余元公式
 
 $$
-\Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin \pi s} (0<s<1)
+\Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin(\pi s)} \quad (0 < s < 1)
 $$
 
 #### 概率论相关
