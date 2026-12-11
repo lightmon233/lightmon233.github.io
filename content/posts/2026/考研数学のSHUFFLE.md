@@ -88,3 +88,23 @@ $$ K = \frac{\left | {y}'' \right |}{(1 + {y}'^2)^{\frac{3}{2}}} $$
 即曲率圆的圆心, 有以下计算公式:
 
 $$ (\alpha, \beta) = \left( x - \frac{y'(1 + y'^2)}{y''}, \ y + \frac{1 + y'^2}{y''} \right) $$
+
+## 为什么梯度和散度都可以表达为向量微分算子
+
+### 哈密顿算子
+
+$$
+\nabla = \boldsymbol{i}\frac{\partial}{\partial x} + \boldsymbol{j}\frac{\partial}{\partial y} + \boldsymbol{k}\frac{\partial}{\partial z}
+$$
+
+#### 数乘形式(梯度)
+
+$$
+\nabla f = \left( \boldsymbol{i}\frac{\partial}{\partial x} + \boldsymbol{j}\frac{\partial}{\partial y} + \boldsymbol{k}\frac{\partial}{\partial z} \right) f = \frac{\partial f}{\partial x}\boldsymbol{i} + \frac{\partial f}{\partial y}\boldsymbol{j} + \frac{\partial f}{\partial z}\boldsymbol{k}
+$$
+
+#### 点乘形式(散度)
+
+$$
+\nabla \cdot \boldsymbol{F} = \left( \boldsymbol{i}\frac{\partial}{\partial x} + \boldsymbol{j}\frac{\partial}{\partial y} + \boldsymbol{k}\frac{\partial}{\partial z} \right) \cdot \left( P\boldsymbol{i} + Q\boldsymbol{j} + R\boldsymbol{k} \right) = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z}
+$$
