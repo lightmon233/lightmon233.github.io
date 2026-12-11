@@ -27,14 +27,16 @@ $$ \Gamma(n+1) = n! $$
 
 #### 余元公式
 
-$$ \Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin \pi s} (0<s<1)$$
+$$
+\Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin \pi s} (0<s<1)
+$$
 
 #### 概率论相关
 
-在 \()\displaystyle \Gamma(s) = \int_0^{+\infty} e^{-x} x^{s-1} dx\) 中，作代换 \(x = u^2\)，有
+在 \(\Gamma(s) = \int_0^{+\infty} e^{-x} x^{s-1} dx\) 中，作代换 \(x = u^2\)，有
 
 $$
-\Gamma(s) = 2 \int_0^{+\infty} e^{-u^2} u^{2s-1} du. \tag{5-2}
+\Gamma(s) = 2 \int_0^{+\infty} e^{-u^2} u^{2s-1} du. \tag{*}
 $$
 
 再令 \(2s-1 = t\) 或 \(s = \frac{1+t}{2}\)，即有
@@ -45,7 +47,7 @@ $$
 
 上式左端是实际应用中常见的积分，它的值可以通过上式用 \(\Gamma\) 函数计算出来。
 
-在(5-2)中，令 \(s = \frac{1}{2}\)，得
+在\(*\)中，令 \(s = \frac{1}{2}\)，得
 
 $$
 2 \int_0^{+\infty} e^{-u^2} du = \Gamma\left( \frac{1}{2} \right) = \sqrt{\pi}.
