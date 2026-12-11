@@ -13,7 +13,7 @@ tags: ["考研", "高等数学", "线性代数", "概率论"]
 
 ### 定义
 
-$$ \Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}\, dt \quad (\operatorname{Re}(z) > 0) $$
+$$ \Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}, dt \quad (\operatorname{Re}(z) > 0) $$
 
 ## 矩阵的tr
 
@@ -23,4 +23,4 @@ $$ \Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}\, dt \quad (\operatorname{Re}(z) >
 
 ## 曲率
 
-$$ K = \frac{\left | {y}\'\' \right |}{(1 + {y}\'^2)^{\frac{3}{2}}} $$
+$$ K = \frac{\left | {y}'' \right |}{(1 + {y}'^2)^{\frac{3}{2}}} $$
