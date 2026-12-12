@@ -9,6 +9,42 @@ tags: ["考研", "高等数学", "线性代数", "概率论"]
 
 {{< katex >}}
 
+## 不定积分
+
+$$
+\frac{1}{1-x} = 1 + x + x^2 + \cdots + x^n + \cdots = \sum_{n=0}^{\infty}x^n \quad (-1 < x < 1)
+$$
+
+$$
+\frac{1}{1+x} = 1 - x + x^2 - \cdots + (-1)^n x^n + \cdots = \sum_{n=0}^{\infty}(-1)^n x^n \quad (-1 < x < 1)
+$$
+
+$$
+e^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+...+\frac{x^{n}}{n!}+... = \sum_{n=0}^{\infty}\frac{x^n}{n!} \quad (-\infty < x < +\infty)
+$$
+
+$$
+\sin x=x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}+...+\left( -1 \right)^{n}\cdot \frac{x^{2n+1}}{\left(2n+1 \right)!}+... = \sum_{n=0}^{\infty}\left( -1 \right)^{n}\cdot \frac{x^{2n+1}}{\left(2n+1 \right)!} \quad (-\infty < x < +\infty)
+$$
+
+$$
+\cos x=1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}-...+\left( -1 \right)^{n}\frac{x^{2n}}{\left( 2n \right)!}+... = \sum_{n=0}^{\infty} \left( -1 \right)^{n}\frac{x^{2n}}{\left( 2n \right)!} \quad (-\infty < x < +\infty)
+$$
+
+$$
+\ln(1+x) = x - \frac{x^{2}}{2} + \frac{x^{3}}{3} + ... + (-1)^{n-1}\frac{x^{n}}{n} + \cdots = \sum_{n=0}^{\infty} (-1)^{n-1}\frac{x^{n}}{n} \quad (-1 < x \le 1)
+$$
+
+$$
+-\ln(1-x) = x + \frac{x^2}{2} + \cdots + \frac{x^n}{n} = \sum_{n=1}^{\infty} \frac{x^n}{n} \quad (-1 \le x < 1)
+$$
+
+$$
+(1+x)^\alpha = 1 + \alpha x + \frac{\alpha (\alpha-1)}{2!}x^2 + \cdots + \frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n + \cdots = \sum_{n=0}^{\infty}\frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n \quad (-1 < x < 1)
+$$
+
+## 无穷级数
+
 ## \(\Gamma\)函数
 
 $$ \Gamma(s) = \int_0^{+\infty} x^{s-1} e^{-x} \, dx (z>0) $$
