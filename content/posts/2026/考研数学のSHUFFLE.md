@@ -11,6 +11,10 @@ tags: ["考研", "高等数学", "线性代数", "概率论"]
 
 ## 不定积分
 
+
+
+## 幂级数
+
 $$
 \frac{1}{1-x} = 1 + x + x^2 + \cdots + x^n + \cdots = \sum_{n=0}^{\infty}x^n \quad (-1 < x < 1)
 $$
@@ -42,8 +46,6 @@ $$
 $$
 (1+x)^\alpha = 1 + \alpha x + \frac{\alpha (\alpha-1)}{2!}x^2 + \cdots + \frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n + \cdots = \sum_{n=0}^{\infty}\frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n \quad (-1 < x < 1)
 $$
-
-## 无穷级数
 
 ## \(\Gamma\)函数
 
