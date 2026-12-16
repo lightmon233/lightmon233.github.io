@@ -11,8 +11,49 @@ tags: ["考研", "高等数学", "线性代数", "概率论"]
 
 ## 不定积分
 
+$$
+\int \frac{\dd x}{a^2+x^2} = \frac{1}{a} \arctan \frac{x}{a} + C
+$$
 
+$$
+\int \frac{\dd x}{a^2-x^2} = \frac{1}{2a} \ln \left | \frac{a+x}{a-x} \right | + C
+$$
 
+$$
+\int \frac{\dd x}{\sqrt{a^2-x^2}} = \arcsin \frac{x}{a} + C
+$$
+
+$$
+\int \frac{\dd x}{\sqrt{x^2+a^2}} = \ln (x+\sqrt{x^2+a^2}) + C
+$$
+
+$$
+\int \frac{\dd x}{\sqrt{x^2-a^2}} = \ln \left | x+\sqrt{x^2-a^2} \right | + C
+$$
+
+$$
+\int \sec^2 x \dd x = \tan x + C
+$$
+
+$$
+\int \csc^2 x \dd x = -\cot x + C
+$$
+
+$$
+\int \sec x \tan x \dd x = \sec x + C
+$$
+
+$$
+\int \csc x \cot x \dd x = -\csc x + C
+$$
+
+$$
+\int \sec x \dd x = \ln \left | \sec x + \tan x \right | + C
+$$
+
+$$
+\int \csc x \dd x = - \ln \left | \csc x + \cot x \right | + C
+$$
 ## 幂级数
 
 $$
