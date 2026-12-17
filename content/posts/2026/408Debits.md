@@ -9,6 +9,119 @@ tags: ["计算机网络", "数据结构", "计算机组成原理", "操作系统
 
 {{< katex >}}
 
+## 一棵二叉树的前序序列和中序序列分别对应一种合法的进栈和出栈次序
+
+```cpp
+#include <iostream>
+#include <cstring>
+#include <stack>
+
+using namespace std;
+
+const int N = 100010;
+const int M = 2 * N; // 二叉树每个节点最多2条出边
+
+// 链式前向星变量
+int h[N];       // 头指针，初始化为 -1
+int e[M];       // 终点
+int ne[M];      // 下一条边
+int type[M];    // 边的类型：0表示左孩子，1表示右孩子
+int idx;        // 边的索引
+
+// 模拟栈轨迹所需的变量
+stack<int> stk;
+
+// 加边函数：x -> y, t: 0(左), 1(右)
+void addEdge(int x, int y, int t) {
+    e[idx] = y;
+    type[idx] = t;
+    ne[idx] = h[x];
+    h[x] = idx++;
+}
+
+// 获取左孩子节点编号，如果没有返回 -1
+int getLeft(int u) {
+    for (int i = h[u]; i != -1; i = ne[i]) {
+        if (type[i] == 0) return e[i];
+    }
+    return -1;
+}
+
+// 获取右孩子节点编号，如果没有返回 -1
+int getRight(int u) {
+    for (int i = h[u]; i != -1; i = ne[i]) {
+        if (type[i] == 1) return e[i];
+    }
+    return -1;
+}
+
+// 模拟中序遍历的栈行为
+void inorderSimulation(int root) {
+    int curr = root;
+
+    while (curr != -1 || !stk.empty()) {
+        // 1. 一路向左，全部入栈
+        while (curr != -1) {
+            cout << "+" << curr << " "; // 入栈打印
+            stk.push(curr);
+            curr = getLeft(curr);
+        }
+
+        // 2. 左边没了，弹出栈顶
+        curr = stk.top();
+        stk.pop();
+
+        // 3. 出栈打印
+        cout << "-" << curr << " ";
+
+        // 4. 转向右孩子
+        curr = getRight(curr);
+    }
+    cout << endl;
+}
+
+int main() {
+    // 优化 IO
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    // 初始化头指针
+    memset(h, -1, sizeof h);
+    idx = 0;
+
+    /*
+     * 构建如下二叉树:
+     *       1
+     *      / \
+     *     2   3
+     *    / \
+     *   4   5
+     */
+    
+    // 添加边：父节点, 子节点, 类型(0左 1右)
+    addEdge(1, 2, 0); // 1 的左孩子是 2
+    addEdge(1, 3, 1); // 1 的右孩子是 3
+    addEdge(2, 4, 0); // 2 的左孩子是 4
+    addEdge(2, 5, 1); // 2 的右孩子是 5
+
+    int root = 1;
+    
+    cout << "栈轨迹模拟 (中序): ";
+    inorderSimulation(root);
+    // 预期输出: +1 +2 +4 -4 -2 +5 -5 -1 +3 -3
+
+    return 0;
+}
+```
+
+
+|遍历|对应关系|
+|---|---|
+|前序遍历|入栈顺序|
+|中序遍历|出栈顺序|
+|后序遍历|第二次出栈|
+
+
 ## 不同二叉树结构数量的计算
 
 ### 问题
