@@ -78,7 +78,7 @@ $$
 $$
 
 $$
-\ln(1+x) = x - \frac{x^{2}}{2} + \frac{x^{3}}{3} + ... + (-1)^{n-1}\frac{x^{n}}{n} + \cdots = \sum_{n=0}^{\infty} (-1)^{n-1}\frac{x^{n}}{n} \quad (-1 < x \le 1)
+\ln(1+x) = x - \frac{x^{2}}{2} + \frac{x^{3}}{3} + ... + (-1)^{n-1}\frac{x^{n}}{n} + \cdots = \sum_{n=1}^{\infty} (-1)^{n-1}\frac{x^{n}}{n} \quad (-1 < x \le 1)
 $$
 
 $$
