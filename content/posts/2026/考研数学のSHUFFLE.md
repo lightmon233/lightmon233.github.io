@@ -55,6 +55,30 @@ $$
 \int \csc x \, \mathrm{d}x = - \ln \left| \csc x + \cot x \right| + C
 $$
 
+## 常系数非齐次线性微分方程
+
+### 一般形式
+
+$$
+a_n y^{(n)} + a_{n-1} y^{(n-1)} + \dots + a_1 y' + a_0 y = f(x)
+$$f(x) = P_m(x) e^{\lambda x}
+
+### 特解
+
+#### \(f(x) = P_m(x) e^{\lambda x}\)
+
+$$
+y^* = x^k Q_m(x) e^{\lambda x}
+$$
+
+#### \(f(x) = e^{\alpha x} [P_l(x) \cos(\beta x) + P_n(x) \sin(\beta x)]\)
+
+$$
+y^* = x^k e^{\alpha x} [R_m(x) \cos(\beta x) + S_m(x) \sin(\beta x)]
+$$
+
+其中\(m = \max(l, n)\)，\(k\)为特征根的重数。
+
 ## 幂级数
 
 $$
