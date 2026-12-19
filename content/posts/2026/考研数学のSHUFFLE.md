@@ -61,7 +61,7 @@ $$
 
 $$
 a_n y^{(n)} + a_{n-1} y^{(n-1)} + \dots + a_1 y' + a_0 y = f(x)
-$$f(x) = P_m(x) e^{\lambda x}
+$$
 
 ### 特解
 
